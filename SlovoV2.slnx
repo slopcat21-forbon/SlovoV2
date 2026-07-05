@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SlovoV2.Tests/SlovoV2.Tests.csproj" />
+  <Project Path="SlovoV2/SlovoV2.csproj" />
+</Solution>

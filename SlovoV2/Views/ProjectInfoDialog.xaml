@@ -1,0 +1,102 @@
+<Window x:Class="SlovoV2.Views.ProjectInfoDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Project Info"
+        Height="500" Width="420"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        WindowStyle="ToolWindow">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#1565C0" Padding="14,12" CornerRadius="4"
+                Margin="0,0,0,16">
+            <TextBlock Text="{Binding ProjectName, FallbackValue='—'}"
+                       FontSize="18" FontWeight="Bold" Foreground="White"/>
+        </Border>
+
+        <!-- Info Content -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="0">
+
+                <!-- Author -->
+                <TextBlock Text="{Binding Localization[Author]}" 
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding Author, FallbackValue='—'}" 
+                           FontWeight="SemiBold" Margin="0,0,0,12"/>
+
+                <!-- Version -->
+                <TextBlock Text="{Binding Localization[Version]}" 
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding Version, FallbackValue='—'}" 
+                           FontWeight="SemiBold" Margin="0,0,0,12"/>
+
+                <!-- Description -->
+                <TextBlock Text="{Binding Localization[Description]}" 
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding Description, FallbackValue='—'}" 
+                           TextWrapping="Wrap" Margin="0,0,0,12"/>
+
+                <Separator Margin="0,0,0,12"/>
+
+                <!-- Statistics -->
+                <TextBlock Text="{Binding Localization[Statistics]}" 
+                           FontWeight="Bold" FontSize="13" Margin="0,0,0,8"/>
+
+                <TextBlock Text="{Binding Localization[TotalWordCount]}" 
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding TotalWords, FallbackValue='0'}" 
+                           FontWeight="SemiBold" Margin="0,0,0,8"/>
+
+                <TextBlock Text="{Binding Localization[TotalCharacterCount]}"
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding TotalChars, FallbackValue='0'}"
+                           FontWeight="SemiBold" Margin="0,0,0,8"/>
+
+                <TextBlock Text="{Binding Localization[TotalCharsNoSpaces]}"
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding TotalCharsNoSpaces, FallbackValue='0'}"
+                           FontWeight="SemiBold" Margin="0,0,0,8"/>
+
+                <TextBlock Text="{Binding Localization[TotalAuthorSheets]}"
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding TotalAuthorSheets, FallbackValue='0'}"
+                           FontWeight="SemiBold" Margin="0,0,0,8"/>
+
+                <TextBlock Text="{Binding Localization[Chapters]}"
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding ChaptersCount, FallbackValue=0}"
+                           FontWeight="SemiBold" Margin="0,0,0,12"/>
+
+                <Separator Margin="0,0,0,12"/>
+
+                <!-- Dates -->
+                <TextBlock Text="{Binding Localization[CreatedAt]}" 
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding CreatedAt, FallbackValue='—'}" 
+                           FontWeight="SemiBold" Margin="0,0,0,8"/>
+
+                <TextBlock Text="{Binding Localization[ModifiedAt]}" 
+                           FontSize="11" Foreground="#666" Margin="0,0,0,2"/>
+                <TextBlock Text="{Binding ModifiedAt, FallbackValue='—'}" 
+                           FontWeight="SemiBold" Margin="0,0,0,8"/>
+
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Close Button -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="{Binding Localization[Close]}" IsCancel="True"
+                    Padding="16,8" MinWidth="80"/>
+        </StackPanel>
+    </Grid>
+</Window>

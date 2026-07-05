@@ -1,0 +1,14 @@
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\SlovoV2.exe
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\book.ico
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\Dictionaries\en_US.aff
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\Dictionaries\en_US.dic
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\Dictionaries\ru_RU.aff
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\Dictionaries\ru_RU.dic
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\Hunspellx64.dll
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\SlovoV2.dll
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\SlovoV2.deps.json
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\SlovoV2.runtimeconfig.json
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\SlovoV2.pdb
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\DocumentFormat.OpenXml.dll
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\DocumentFormat.OpenXml.Framework.dll
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\ReleaseBuild\NHunspell.dll

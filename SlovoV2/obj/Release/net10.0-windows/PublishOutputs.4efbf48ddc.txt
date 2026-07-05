@@ -1,0 +1,7 @@
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\SlovoV2\bin\Release\net10.0-windows\publish\SlovoV2.exe
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\SlovoV2\bin\Release\net10.0-windows\publish\SlovoV2.dll
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\SlovoV2\bin\Release\net10.0-windows\publish\SlovoV2.deps.json
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\SlovoV2\bin\Release\net10.0-windows\publish\SlovoV2.runtimeconfig.json
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\SlovoV2\bin\Release\net10.0-windows\publish\SlovoV2.pdb
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\SlovoV2\bin\Release\net10.0-windows\publish\DocumentFormat.OpenXml.dll
+c:\Users\TREIDCOMPUTERS\source\repos\SlovoV2\SlovoV2\bin\Release\net10.0-windows\publish\DocumentFormat.OpenXml.Framework.dll

@@ -1,0 +1,68 @@
+<Window x:Class="SlovoV2.Views.EditProjectDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Edit Project"
+        Height="340" Width="450"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        WindowStyle="ToolWindow">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Project Name -->
+        <Grid Grid.Row="0" Margin="0,0,0,12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Text="Project Name" FontSize="12" Foreground="#666" Margin="0,0,0,4"/>
+            <TextBox Grid.Row="1" Text="{Binding ProjectName, UpdateSourceTrigger=PropertyChanged}"
+                     Padding="8,6" FontSize="14"/>
+        </Grid>
+
+        <!-- Author -->
+        <Grid Grid.Row="1" Margin="0,0,0,12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Text="Author" FontSize="12" Foreground="#666" Margin="0,0,0,4"/>
+            <TextBox Grid.Row="1" Text="{Binding Author, UpdateSourceTrigger=PropertyChanged}"
+                     Padding="8,6" FontSize="14"/>
+        </Grid>
+
+        <!-- Description -->
+        <Grid Grid.Row="2" Margin="0,0,0,8">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <TextBlock Grid.Row="0" Text="Description" FontSize="12" Foreground="#666" Margin="0,0,0,4"/>
+            <TextBox Grid.Row="1" Text="{Binding Description, UpdateSourceTrigger=PropertyChanged}"
+                     AcceptsReturn="True" TextWrapping="Wrap"
+                     Padding="8,6" FontSize="13"
+                     MinHeight="50" MaxHeight="70"
+                     VerticalScrollBarVisibility="Auto"/>
+        </Grid>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Save" Command="{Binding SaveCommand}"
+                    Padding="16,8" Margin="0,0,8,0" MinWidth="80"
+                    IsDefault="True"/>
+            <Button Content="Cancel" Command="{Binding CancelCommand}"
+                    Padding="16,8" MinWidth="80"
+                    IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>
